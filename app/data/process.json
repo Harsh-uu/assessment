@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Product Teams",
+    "description": "Product teams use many tools, slowing execution. Connecting workflows and centralizing decisions helps teams gain clarity and focus on building.",
+    "img": "f1.png",
+    "logo": "logo1.png"
+  },
+  {
+    "title": "Operations",
+    "description": "Operations depend on team coordination and tools. Automated workflows and visibility help reduce manual effort and ensure consistent execution.",
+    "img": "f2.png",
+    "logo": "logo2.png"
+  },
+  {
+    "title": "Data Team",
+    "description": "Data is valuable when accessible and structured. Unifying data helps teams track performance, uncover patterns, and make confident decisions.",
+    "img": "f3.png",
+    "logo": "logo3.png"
+  },
+  {
+    "title": "Enterprise",
+    "description": "As organizations grow, systems get complex. Our platform keeps everything connected, reliable, and scalable—supporting high-performance operations.",
+    "img": "f4.png",
+    "logo": "logo4.png"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm exec *)",
+      "Bash(dir app\\\\components)",
+      "Bash(dir process.json)"
+    ]
+  }
+}
